@@ -1,0 +1,6 @@
+@Expense_APP_Practice_New_HostAddress = http://localhost:5147
+
+GET {{Expense_APP_Practice_New_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
